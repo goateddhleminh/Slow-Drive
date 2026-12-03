@@ -23,7 +23,7 @@
 <br />
 <br />
 
-[🎮 **Play Live Demo**](https://verdant-rush.vercel.app) &nbsp;•&nbsp; [📖 **System Architecture**](#-tech-stack--architecture) &nbsp;•&nbsp; [🕹️ **Quick Start**](#-frictionless-quick-start--60s) &nbsp;•&nbsp; [🐛 **Report Bug**](https://github.com/goateddhleminh/Slow-Drive/issues)
+[🎮 **Play Live Demo**](https://slow-drive.vercel.app) &nbsp;•&nbsp; [📖 **System Architecture**](#-tech-stack--architecture) &nbsp;•&nbsp; [🕹️ **Quick Start**](#-frictionless-quick-start--60s) &nbsp;•&nbsp; [🐛 **Report Bug**](https://github.com/goateddhleminh/Slow-Drive/issues)
 
 </div>
 
