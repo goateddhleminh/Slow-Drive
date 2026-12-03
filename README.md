@@ -1,14 +1,14 @@
 <div align="center">
 
-# 🌲 VERDANT RUSH
+# 🌲 SLOW DRIVE
 ### *"Breathe in. Floor it."*
 
 **A calm, sunlit 3D forest racing game for the browser that fuses serene nature exploration with high-speed arcade driving to help players decompress.**
 
 <br />
 
-[![Release](https://img.shields.io/badge/version-1.0.0-10b981?style=for-the-badge&logo=semver&logoColor=white)](https://github.com/goateddhleminh/verdant-rush/releases)
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/goateddhleminh/verdant-rush/actions)
+[![Release](https://img.shields.io/badge/version-1.0.0-10b981?style=for-the-badge&logo=semver&logoColor=white)](https://github.com/goateddhleminh/Slow-Drive/releases)
+[![Build Status](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/goateddhleminh/Slow-Drive/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![Three.js](https://img.shields.io/badge/Three.js-r169-black?style=for-the-badge&logo=three.js&logoColor=white)](https://threejs.org/)
 [![React](https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
@@ -18,12 +18,12 @@
 
 <br />
 
-<img src="./public/assets/images/hero-forest.jpg" alt="Verdant Rush Gameplay Preview" width="85%" style="border-radius: 14px; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45); border: 1px solid rgba(255, 255, 255, 0.1);" />
+<img src="./public/assets/images/hero-forest.jpg" alt="Slow Drive Gameplay Preview" width="85%" style="border-radius: 14px; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45); border: 1px solid rgba(255, 255, 255, 0.1);" />
 
 <br />
 <br />
 
-[🎮 **Play Live Demo**](https://verdant-rush.vercel.app) &nbsp;•&nbsp; [📖 **System Architecture**](#-tech-stack--architecture) &nbsp;•&nbsp; [🕹️ **Quick Start**](#-frictionless-quick-start--60s) &nbsp;•&nbsp; [🐛 **Report Bug**](https://github.com/goateddhleminh/verdant-rush/issues)
+[🎮 **Play Live Demo**](https://verdant-rush.vercel.app) &nbsp;•&nbsp; [📖 **System Architecture**](#-tech-stack--architecture) &nbsp;•&nbsp; [🕹️ **Quick Start**](#-frictionless-quick-start--60s) &nbsp;•&nbsp; [🐛 **Report Bug**](https://github.com/goateddhleminh/Slow-Drive/issues)
 
 </div>
 
@@ -143,8 +143,8 @@ Ensure you have the following installed locally:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/goateddhleminh/verdant-rush.git
-cd verdant-rush
+git clone https://github.com/goateddhleminh/Slow-Drive.git
+cd Slow-Drive
 
 # 2. Install dependencies (resolves React 18 & R3F peer dependencies cleanly)
 npm install --legacy-peer-deps
@@ -167,12 +167,12 @@ npm run preview
 
 ### Environment Variables
 
-Verdant Rush runs out-of-the-box with zero mandatory environment variables. Optional configurations can be declared in a `.env.local` file:
+Slow Drive runs out-of-the-box with zero mandatory environment variables. Optional configurations can be declared in a `.env.local` file:
 
 | Variable | Type | Description | Default / Example |
 | :--- | :--- | :--- | :--- |
 | `VITE_BASE_PATH` | `string` | Base public asset path for custom CDN or sub-path routing | `"/"` |
-| `VITE_APP_TITLE` | `string` | Title shown in the browser window and tabs | `"Verdant Rush"` |
+| `VITE_APP_TITLE` | `string` | Title shown in the browser window and tabs | `"Slow Drive"` |
 | `VITE_ENABLE_PERF_MONITOR` | `boolean` | Display in-engine FPS and draw-call telemetry by default | `false` |
 
 ---
@@ -180,7 +180,7 @@ Verdant Rush runs out-of-the-box with zero mandatory environment variables. Opti
 ## 📁 Project Directory Tree
 
 ```text
-verdant-rush/
+Slow-Drive/
 ├── public/
 │   └── assets/
 │       ├── audio/              # Sound effects, engine synthesis WAVs, and soundtrack loops
@@ -241,7 +241,7 @@ verdant-rush/
 
 Contributions are warmly welcomed! To contribute:
 
-1. **Fork** the repository on GitHub: `https://github.com/goateddhleminh/verdant-rush`
+1. **Fork** the repository on GitHub: `https://github.com/goateddhleminh/Slow-Drive`
 2. **Create a Feature Branch**:
    ```bash
    git checkout -b feature/amazing-feature

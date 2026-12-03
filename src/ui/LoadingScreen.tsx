@@ -37,7 +37,7 @@ export const LoadingScreen: React.FC<LoadingScreenProps> = ({ progress, statusTe
 
         <div className="text-center">
           <h1 className="text-5xl font-extrabold italic tracking-tight font-display text-[#F5EFD9] drop-shadow-md">
-            VERDANT RUSH
+            SLOW DRIVE
           </h1>
           <p className="text-sm font-semibold tracking-wider text-[#F2B544] mt-1">
             "Breathe in. Floor it."

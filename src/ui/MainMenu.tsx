@@ -99,7 +99,7 @@ export const MainMenu: React.FC = () => {
             Calm World • Exciting Driving
           </div>
           <h1 className="text-5xl md:text-7xl font-black text-white tracking-tighter uppercase drop-shadow-[0_4px_24px_rgba(0,0,0,0.8)] leading-none">
-            VERDANT <span className="text-emerald-400">RUSH</span>
+            SLOW <span className="text-emerald-400">DRIVE</span>
           </h1>
           <p className="text-base md:text-lg text-zinc-300 font-semibold tracking-wide italic mt-2 drop-shadow">
             "Breathe in. Floor it."

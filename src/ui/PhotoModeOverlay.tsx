@@ -25,7 +25,7 @@ export const PhotoModeOverlay: React.FC = () => {
           const dataUrl = canvas.toDataURL('image/png');
           const link = document.createElement('a');
           const timestamp = new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19);
-          link.download = `verdant-rush-${timestamp}.png`;
+          link.download = `slow-drive-${timestamp}.png`;
           link.href = dataUrl;
           link.click();
 

@@ -15,8 +15,8 @@ import {
 import { getGameData, getUpgradeCost, getVehicleById } from '../data/gameData';
 import { audioManager } from '../audio/audioManager';
 
-const SAVE_KEY = 'verdant-rush-save-v1';
-const GHOST_KEY = 'verdant-rush-ghosts-v1';
+const SAVE_KEY = 'slow-drive-save-v1';
+const GHOST_KEY = 'slow-drive-ghosts-v1';
 
 export interface PlayerStats {
   racesFinished: number;
@@ -288,7 +288,7 @@ export function getDefaultCustomisation(vehicleId: string): VehicleCustomisation
         color: v.defaultColor,
         accent: v.defaultAccent,
         wheelStyle: v.defaultWheel || 'sport',
-        plateText: 'VERDANT',
+        plateText: 'SLOWDRV',
       };
     } catch {
       cached = {
@@ -296,7 +296,7 @@ export function getDefaultCustomisation(vehicleId: string): VehicleCustomisation
         color: '#5BA55B',
         accent: '#F5EFD9',
         wheelStyle: 'sport',
-        plateText: 'VERDANT',
+        plateText: 'SLOWDRV',
       };
     }
     defaultCustomisationsCache.set(vehicleId, cached);

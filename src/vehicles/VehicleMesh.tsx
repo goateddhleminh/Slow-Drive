@@ -190,7 +190,7 @@ export const VehicleMesh: React.FC<VehicleMeshProps> = ({
       ctx.font = 'bold 34px Nunito, sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
-      ctx.fillText((customisation.plateText || 'VERDANT').slice(0, 8).toUpperCase(), 128, 34);
+      ctx.fillText((customisation.plateText || 'SLOWDRV').slice(0, 8).toUpperCase(), 128, 34);
     }
     const tex = new THREE.CanvasTexture(canvas);
     tex.colorSpace = THREE.SRGBColorSpace;
